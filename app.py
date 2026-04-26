@@ -76,8 +76,8 @@ a { color: #667eea; font-size: 18px; }
 </head>
 <body>
 <h1>📧 Контакты</h1>
-<p><strong>Email:</strong> minaplay08@example.com</p>
-<p><strong>Telegram:</strong> @minaplay08</p>
+<p><strong>Email:</strong> minaplay08@gmail.com</p>
+<p><strong>Telegram:</strong> @qwexstz</p>
 <p><strong>GitHub:</strong> github.com/minaplay08-cyber</p>
 <a href="/">← На главную</a>
 </body>
